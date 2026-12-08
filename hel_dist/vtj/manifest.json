@@ -1,0 +1,14 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-tms",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Tms",
+  "assetsLibrary": "MeltCompsVue3TmsMaterial",
+  "components": [
+    "TmsShipmentBoard",
+    "TmsRouteTimeline"
+  ],
+  "material": "926936540146733f/material.js",
+  "hel": "926936540146733f/hel.js",
+  "umd": "926936540146733f/umd.js"
+}
